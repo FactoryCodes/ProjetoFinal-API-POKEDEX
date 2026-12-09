@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéCards TCG - Fada</title>
+  <link rel="stylesheet" href="../CSS/global.css">
+  <link rel="stylesheet" href="../CSS/cards.css">
+  <link rel="stylesheet" href="../CSS/temas.css">
+</head>
+<body class="tema-fada">
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo">PokéCards TCG</a>
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="dragao.html">Dragão</a>
+        <a href="fada.html" class="ativo">Fada</a>
+        <a href="fantasma.html">Fantasma</a>
+        <a href="psiquico.html">Psíquico</a>
+        <a href="../equipe.html">Equipe</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <h1>Cartas do Elemento Fada</h1>
+    <section id="cards-container" class="grid-cards"></section>
+  </main>
+  <footer><p>Projeto Integrador - Curso Técnico em Desenvolvimento de Sistemas</p></footer>
+  <script src="../js/api.js"></script>
+  <script>carregarCardsPorTipo('fairy', 'cards-container');</script>
+</body>
+</html>

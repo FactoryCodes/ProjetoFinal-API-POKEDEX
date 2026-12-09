@@ -1,0 +1,31 @@
+/* Tema Dragão */
+body.tema-dragao {
+  --cor-borda: #4f46e5;
+  --cor-destaque: #3730a3;
+  --cor-fundo-img: #e0e7ff;
+}
+body.tema-dragao h1 { color: #3730a3; }
+
+/* Tema Fada */
+body.tema-fada {
+  --cor-borda: #ec4899;
+  --cor-destaque: #be185d;
+  --cor-fundo-img: #fce7f3;
+}
+body.tema-fada h1 { color: #be185d; }
+
+/* Tema Fantasma */
+body.tema-fantasma {
+  --cor-borda: #7e22ce;
+  --cor-destaque: #581c87;
+  --cor-fundo-img: #f3e8ff;
+}
+body.tema-fantasma h1 { color: #581c87; }
+
+/* Tema Psíquico */
+body.tema-psiquico {
+  --cor-borda: #e11d48;
+  --cor-destaque: #9f1239;
+  --cor-fundo-img: #ffe4e6;
+}
+body.tema-psiquico h1 { color: #9f1239; }
