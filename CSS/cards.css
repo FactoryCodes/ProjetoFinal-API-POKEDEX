@@ -1,4 +1,6 @@
 .tcg-card {
+  flex: 1 1 300px; /* Tenta ocupar 300px, cresce se sobrar espaço e quebra se não couber */
+  max-width: 360px; /* Impede que o card fique gigante quando estiver sozinho */
   background: #fff;
   border: 8px solid var(--cor-borda, #ccc);
   border-radius: 16px;
