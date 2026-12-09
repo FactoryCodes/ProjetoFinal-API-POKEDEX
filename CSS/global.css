@@ -50,6 +50,12 @@ body {
 }
 
 /* Conteúdo Principal */
+.fotopikachu img {
+    width: 100%;
+    margin: 0 auto;
+    
+}
+
 main {
   flex: 1;
   max-width: 1200px;
