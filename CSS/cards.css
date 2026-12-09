@@ -12,10 +12,6 @@
   transition: transform 0.2s;
 }
 
-.tcg-card:hover {
-  transform: translateY(-6px);
-}
-
 .card-header {
   display: flex;
   justify-content: space-between;
@@ -40,17 +36,22 @@
 }
 
 .card-img {
-  background: var(--cor-fundo-img, #f0f0f0);
-  border-radius: 10px;
-  padding: 1rem;
-  text-align: center;
-  margin-bottom: 0.8rem;
+ background: transparent; /* Remove a caixa cinza ao redor da foto */
+  border: none;
+  padding: 0;
+  margin: 0.5rem auto 1rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .card-img img {
-  width: 160px;
-  height: 160px;
-  object-fit: contain;
+  width: 180px;            /* Deixa todas as fotos com a mesma largura */
+  height: 180px;           /* Deixa todas as fotos com a mesma altura */
+  object-fit: cover;       /* Corta as sobras sem esticar ou achatar o rosto */
+  object-position: center; /* Centraliza o rosto na foto */
+  border-radius: 12px;     /* Cantos levemente arredondados (use 50% se quiser redonda) */
+  border: none;
 }
 
 .card-types {
