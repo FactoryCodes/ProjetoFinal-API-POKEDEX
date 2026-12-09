@@ -12,6 +12,42 @@ body {
   flex-direction: column;
   min-height: 100vh;
 }
+.fotopikachu {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../img/thumb-1920-1377211.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 100%;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 2rem;
+}
+
+.conteudo-banner {
+    max-width: 800px;
+    text-align: center;
+    color: white;
+}
+
+.conteudo-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.conteudo-banner p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.conteudo-banner strong {
+    color: #ffcb05;
+}
 
 /* Navbar Global */
 .navbar {
@@ -20,14 +56,13 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
   gap: 1rem;
 }
 
 .navbar .logo {
    display: flex;
   align-items: center;
-  gap: 3px; /* Espaço entre a logo e o texto amarelo */
+  gap: 3px;
   color: #ffcb05;
   font-weight: bold;
   font-size: 1.4rem;
@@ -52,12 +87,6 @@ body {
   background-color: #3b4cca;
 }
 
-/* Conteúdo Principal */
-.fotopikachu img {
-    width: 100%;
-    margin: 0 auto;
-    
-}
 
 main {
   flex: 1;
@@ -73,12 +102,11 @@ h1 {
   font-size: 2rem;
 }
 
-/* Grid Responsivo (RNF01: 3 Desktop, 2 Tablet, 1 Mobile) */
 .grid-cards {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 24px; /* Vai separar os cards tanto na horizontal quanto na vertical */
+  gap: 24px;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
@@ -96,7 +124,6 @@ h1 {
   }
 }
 
-/* Estados de Loading e Erro */
 .loading, .erro {
   grid-column: 1 / -1;
   text-align: center;
@@ -109,7 +136,7 @@ h1 {
 .loading { background: #e0e7ff; color: #1e3a8a; }
 .erro { background: #fee2e2; color: #991b1b; }
 
-/* Rodapé */
+
 footer {
   background-color: #1e1e2f;
   color: #ccc;

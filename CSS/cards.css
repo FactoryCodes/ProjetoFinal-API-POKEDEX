@@ -1,6 +1,6 @@
 .tcg-card {
-  flex: 1 1 300px; /* Tenta ocupar 300px, cresce se sobrar espaço e quebra se não couber */
-  max-width: 360px; /* Impede que o card fique gigante quando estiver sozinho */
+  flex: 1 1 300px; 
+  max-width: 360px; 
   background: #fff;
   border: 8px solid var(--cor-borda, #ccc);
   border-radius: 16px;
@@ -36,7 +36,7 @@
 }
 
 .card-img {
- background: transparent; /* Remove a caixa cinza ao redor da foto */
+ background: transparent; 
   border: none;
   padding: 0;
   margin: 0.5rem auto 1rem auto;
@@ -46,11 +46,11 @@
 }
 
 .card-img img {
-  width: 180px;            /* Deixa todas as fotos com a mesma largura */
-  height: 180px;           /* Deixa todas as fotos com a mesma altura */
-  object-fit: cover;       /* Corta as sobras sem esticar ou achatar o rosto */
-  object-position: center; /* Centraliza o rosto na foto */
-  border-radius: 12px;     /* Cantos levemente arredondados (use 50% se quiser redonda) */
+  width: 180px;           
+  height: 180px;          
+  object-fit: cover;       
+  object-position: center;
+  border-radius: 12px;     
   border: none;
 }
 
