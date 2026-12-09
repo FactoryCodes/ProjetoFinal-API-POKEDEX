@@ -66,9 +66,13 @@ h1 {
 
 /* Grid Responsivo (RNF01: 3 Desktop, 2 Tablet, 1 Mobile) */
 .grid-cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px; /* Vai separar os cards tanto na horizontal quanto na vertical */
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 @media (max-width: 900px) {
