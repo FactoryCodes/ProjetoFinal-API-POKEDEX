@@ -42,8 +42,8 @@ async function carregarCardsPorTipo(tipo, idContainer) {
         </article>
       `;
     });
-  } catch (err) {
-    console.error('Detalhe do erro:', err);
+  } catch (erro) {
+    console.error('Detalhe do erro:', erro);
     container.innerHTML = '<div class="erro">Falha ao conectar com os servidores da PokéAPI.</div>';
   }
 }
