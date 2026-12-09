@@ -12,10 +12,6 @@
   transition: transform 0.2s;
 }
 
-.tcg-card:hover {
-  transform: translateY(-6px);
-}
-
 .card-header {
   display: flex;
   justify-content: space-between;
