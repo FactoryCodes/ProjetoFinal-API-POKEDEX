@@ -9,10 +9,10 @@ body.tema-dragao h1 { color: #3730a3; }
 
 body.tema-fada {
   --cor-borda: #ec4899;
-  --cor-destaque: #be185d;
+  --cor-destaque: #db32ae;
   --cor-fundo-img: #fce7f3;
 }
-body.tema-fada h1 { color: #be185d; }
+body.tema-fada h1 { color: #c72a6b; }
 
 
 body.tema-fantasma {
@@ -24,8 +24,8 @@ body.tema-fantasma h1 { color: #581c87; }
 
 
 body.tema-psiquico {
-  --cor-borda: #e11d48;
-  --cor-destaque: #9f1239;
+  --cor-borda: #ed5475;
+  --cor-destaque: #bc2c54;
   --cor-fundo-img: #ffe4e6;
 }
-body.tema-psiquico h1 { color: #9f1239; }
+body.tema-psiquico h1 { color: #b8204b; }
