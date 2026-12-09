@@ -141,7 +141,7 @@ h2 {
     text-align: center;
 } 
 
-/* Estilo extra para os cards individuais ficarem organizados */
+
 .card-elemento {
     background-color: #f4f6f9;
     padding: 1rem;
@@ -152,6 +152,14 @@ h2 {
     gap: 0.8rem;
 }
 
+.card-elemento:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+    background-color: #f7d242;
+    color: #1e1e2f; 
+}
+
+
 .card-elemento a {
     background-color: #3b4cca;
     color: white;
@@ -160,6 +168,8 @@ h2 {
     border-radius: 6px;
     font-weight: bold;
 }
+
+
 @media (max-width: 900px) {
   .grid-cards {
     grid-template-columns: repeat(2, 1fr);
