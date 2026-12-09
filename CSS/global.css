@@ -16,7 +16,7 @@ body {
 /* Navbar Global */
 .navbar {
   background-color: #1e1e2f;
-  padding: 1rem 2rem;
+  padding: 0.8rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -25,6 +25,9 @@ body {
 }
 
 .navbar .logo {
+   display: flex;
+  align-items: center;
+  gap: 3px; /* Espaço entre a logo e o texto amarelo */
   color: #ffcb05;
   font-weight: bold;
   font-size: 1.4rem;
