@@ -16,3 +16,7 @@ RNF04: O site deve apresentar textos legíveis, bom contraste entre cores e desc
 RN01:Cada Pokémon deve ter um nome, força,tipo, imagem e peso 
 RN02: Cada card deve possuir uma imagem correspondente ao Pokémon cadastrado 
 RN03: Não podem existir cards sem nome ou imagem
+
+O site será um espaço para conhecer e explorar vários cards de Pokémon.Nele, será possível ver as imagens dos Pokémon e algumas informações, como nome, tipo, peso, força e altura. 
+Eles são separados por elementos como fantasma, psíquico e dragão.
+O objetivo é criar um site divertido, organizado e fácil de usar, onde os indivíduos possam explorar diferentes cards e conhecer mais sobre o universo Pokémon.
