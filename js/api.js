@@ -12,7 +12,7 @@ async function carregarCardsPorTipo(tipo, idContainer) {
     }
 
     const dadosTipo = await resTipo.json();
-    const seisPrimeiros = dadosTipo.pokemon.slice(0, 6);
+    const seisPrimeiros = dadosTipo.pokemon.slice(0, 12);
 
     // Dispara requisições paralelas para os 6 Pokémon da categoria
     const promessas = seisPrimeiros.map(async (item) => {
